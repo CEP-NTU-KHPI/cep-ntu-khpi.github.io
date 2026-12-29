@@ -1,0 +1,24 @@
+{
+  "slug": "logic-labs",
+  "owner": "github-name",
+  "repository": "logic",
+  "path": "labs",
+  "mode": "bilingual",
+  "year": 2026,
+  "level": "bachelor",
+  "course": 1,
+  "semester": 2,
+  "kind": "labs",
+  "uk": {
+    "title": "Лабораторні роботи з цифрової логіки",
+    "subject": "Цифрова логіка",
+    "authors": "Ім’я та прізвище",
+    "description": "Складіть таблицю істинності та перевірте схему."
+  },
+  "en": {
+    "title": "Digital Logic Lab Manual",
+    "subject": "Digital Logic",
+    "authors": "Author name",
+    "description": "Construct a truth table and test the circuit."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "stbp",
+  "owner": "CEP-NTU-KHPI",
+  "mode": "bilingual",
+  "uk": {
+    "title": "Сучасні технології безпечного програмування",
+    "label": "Магістратура · 16 тем",
+    "description": "Посібник для самостійної роботи магістрантів. Відкрийте першу тему, щоб побачити, які завдання виконують студенти.",
+    "authors": "В. М. Савченко, О. В. Мнушка",
+    "subject": "СТБП · Сучасні технології безпечного програмування"
+  },
+  "en": {
+    "title": "Modern Technologies of Secure Programming",
+    "label": "Master’s · 16 topics",
+    "description": "A self-study guide for master’s students. Open the first topic to see the kinds of problems students work on.",
+    "authors": "V. M. Savchenko, O. V. Mnushka",
+    "subject": "STBP · Modern Technologies of Secure Programming"
+  },
+  "year": 2025,
+  "level": "master",
+  "course": 1,
+  "semester": 1,
+  "kind": "self"
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "my-course",
+  "owner": "github-name",
+  "mode": "repo",
+  "uk": {
+    "title": "Назва дисципліни",
+    "description": "Що зможе спробувати вступник або студент?"
+  },
+  "en": {
+    "title": "Course title",
+    "description": "What can prospective students try?"
+  }
+}

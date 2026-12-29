@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://cep-ntu-khpi.github.io/sitemap.xml
+Sitemap: https://cep-ntu-khpi.github.io/stbp/sitemap.xml
