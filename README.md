@@ -9,6 +9,7 @@
 [Бібліотека кафедри](https://cep-ntu-khpi.github.io/library/) · [Department library](https://cep-ntu-khpi.github.io/en/library/)
 
 <!-- BOOKS:START -->
+- [Об’єктно-орієнтоване програмування мовою Python](https://cep-ntu-khpi.github.io/oop-python/) · [Object-Oriented Programming in Python](https://cep-ntu-khpi.github.io/oop-python/) · [GitHub](https://github.com/CEP-NTU-KHPI/oop-python)
 - [Сучасні технології безпечного програмування](https://cep-ntu-khpi.github.io/stbp/) · [Modern Technologies of Secure Programming](https://cep-ntu-khpi.github.io/stbp/en/) · [GitHub](https://github.com/CEP-NTU-KHPI/stbp)
 <!-- BOOKS:END -->
 
@@ -19,3 +20,5 @@
 ## Для редактора
 
 Виконайте `python -B tools/catalog.py build`, перегляньте зміни й виконайте `python -B tools/catalog.py check`. Скрипт використовує стандартну бібліотеку Python 3.11+. Статичний сайт міститься в `docs`. Для публікації оберіть гілку `main` і каталог `/docs`.
+
+Усі права на код і дизайн сайту застережено. [Умови використання · Terms of use](LICENSE.md)

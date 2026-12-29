@@ -1,0 +1,23 @@
+{
+  "slug": "oop-python",
+  "owner": "CEP-NTU-KHPI",
+  "mode": "uk",
+  "cover": "shared",
+  "year": 2021,
+  "kind": "guide",
+  "level": "bachelor",
+  "uk": {
+    "title": "Об’єктно-орієнтоване програмування мовою Python",
+    "authors": "О. В. Мнушка, В. М. Савченко, О. Б. Маций",
+    "description": "Як спроєктувати клас, написати модульні тести й перевірити взаємодію об’єктів. Десять тем із практичними завданнями та прикладами для завантаження.",
+    "label": "Навчальний посібник · 2021",
+    "subject": "Об’єктно-орієнтоване програмування (ООП), Python 3"
+  },
+  "en": {
+    "title": "Object-Oriented Programming in Python",
+    "authors": "O. V. Mnushka, V. M. Savchenko, O. B. Matsiy",
+    "description": "Learn to design classes, write unit tests and check how objects interact. Ten topics with exercises and downloadable examples. The book is in Ukrainian.",
+    "label": "Study guide · 2021",
+    "subject": "Object-oriented programming (OOP), Python 3"
+  }
+}
